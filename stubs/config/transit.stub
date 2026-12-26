@@ -2,7 +2,7 @@
 to: config/transit.ts
 ---
 import { defineConfig, socials } from '@c9up/transit'
-import env from '#start/env'
+import env from '#start/env.js'
 
 export default defineConfig({
   // The key is yours: it is what `transit.begin(name)` asks for.
