@@ -62,8 +62,7 @@ function isReplayRedisClient(value: unknown): value is ReplayRedisClient {
 }
 
 export type ReplayRedisResolver =
-	| ReplayRedisClient
-	| (() => ReplayRedisClient | Promise<ReplayRedisClient>);
+	ReplayRedisClient | (() => ReplayRedisClient | Promise<ReplayRedisClient>);
 
 export interface RedisReplayOptions {
 	/** Key prefix. Default `"transit:saml:assertion:"`. */
